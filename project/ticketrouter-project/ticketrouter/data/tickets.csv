@@ -1,0 +1,101 @@
+ticket_id,customer,text,queue,priority
+T001,Rahul,I was charged twice for order ORD-1042 this month. Please fix this urgently.,Billing,High
+T002,Fathima,My invoice shows a different amount than what I agreed to pay.,Billing,Medium
+T003,Arjun,Can you send me a copy of last month's invoice?,Billing,Low
+T004,Meera,Why is there an extra fee of 5 dollars on my bill?,Billing,Medium
+T005,Vishnu,My card was charged but the order ORD-1187 shows as unpaid.,Billing,High
+T006,Sneha,I want to update the payment method on my account.,Billing,Low
+T007,Nikhil,The subscription renewed without any notice and I was billed.,Billing,Medium
+T008,Aisha,I need a GST invoice for order ORD-1203 for my company records.,Billing,Low
+T009,Kiran,There is an unknown transaction from your store on my statement. Is this fraud?,Billing,High
+T010,Anjali,Promo code was not applied and I paid full price.,Billing,Medium
+T011,Rahul,How do I change my billing address?,Billing,Low
+T012,Fathima,Payment failed three times but money was deducted from my bank.,Billing,High
+T013,Arjun,I was billed for the premium plan but I am on the basic plan.,Billing,Medium
+T014,Meera,Could you explain the tax amount on my receipt?,Billing,Low
+T015,Vishnu,The amount deducted is more than the cart total for ORD-1310.,Billing,Medium
+T016,Sneha,Please stop the auto-debit on my card immediately.,Billing,High
+T017,Nikhil,I never got a receipt after paying.,Billing,Low
+T018,Aisha,My wallet balance was used without my permission for a purchase.,Billing,High
+T019,Kiran,Was the EMI option applied? My statement shows the full amount.,Billing,Medium
+T020,Anjali,Just wondering when my next payment is due.,Billing,Low
+T021,Rahul,My order ORD-2011 was supposed to arrive last week and still has not come.,Delivery,High
+T022,Fathima,Tracking has not updated for five days.,Delivery,Medium
+T023,Arjun,The courier marked it delivered but I did not receive anything.,Delivery,High
+T024,Meera,Can I change the delivery address for ORD-2054?,Delivery,Medium
+T025,Vishnu,When will my package arrive?,Delivery,Low
+T026,Sneha,The delivery person left the parcel with a stranger.,Delivery,High
+T027,Nikhil,Is it possible to get delivery on a weekend?,Delivery,Low
+T028,Aisha,My package is stuck at the local hub since Monday.,Delivery,Medium
+T029,Kiran,"I need this order urgently before Friday, can you speed up shipping?",Delivery,High
+T030,Anjali,The shipping estimate changed from 2 days to 10 days.,Delivery,Medium
+T031,Rahul,Do you ship to Kollam?,Delivery,Low
+T032,Fathima,Only one of two parcels arrived for ORD-2120.,Delivery,Medium
+T033,Arjun,The courier never called and sent the package back to the warehouse.,Delivery,Medium
+T034,Meera,Where is my order? It has been two weeks.,Delivery,High
+T035,Vishnu,Can you hold my package at the pickup point?,Delivery,Low
+T036,Sneha,The tracking link you sent does not open any shipment details.,Delivery,Medium
+T037,Nikhil,The driver asked for extra money to hand over the parcel.,Delivery,High
+T038,Aisha,Please deliver after 6 pm as nobody is home during the day.,Delivery,Low
+T039,Kiran,My order was dispatched to the wrong city.,Delivery,High
+T040,Anjali,How long does standard shipping usually take?,Delivery,Low
+T041,Rahul,The app crashes every time I open the cart.,Technical Support,High
+T042,Fathima,"I cannot log in, it says wrong password even after reset.",Technical Support,High
+T043,Arjun,The website is very slow on my phone.,Technical Support,Medium
+T044,Meera,I am not receiving the OTP for login.,Technical Support,High
+T045,Vishnu,The search bar shows no results for anything.,Technical Support,Medium
+T046,Sneha,How do I enable notifications in the app?,Technical Support,Low
+T047,Nikhil,Checkout button does not respond when I click it.,Technical Support,High
+T048,Aisha,My account shows someone else's name after the update.,Technical Support,High
+T049,Kiran,Product images are not loading on the site.,Technical Support,Medium
+T050,Anjali,The app keeps logging me out.,Technical Support,Medium
+T051,Rahul,Is there a dark mode in the app?,Technical Support,Low
+T052,Fathima,Error 500 appears when I try to view my orders.,Technical Support,Medium
+T053,Arjun,The smart plug I bought will not connect to WiFi.,Technical Support,Medium
+T054,Meera,Password reset email never arrives.,Technical Support,Medium
+T055,Vishnu,The page freezes when I add an item to my wishlist.,Technical Support,Medium
+T056,Sneha,How do I link my device to the mobile app?,Technical Support,Low
+T057,Nikhil,"The payment page shows a blank screen, I cannot complete my order.",Technical Support,High
+T058,Aisha,App update failed and now it will not open at all.,Technical Support,High
+T059,Kiran,Can you tell me which browsers are supported?,Technical Support,Low
+T060,Anjali,The headphones firmware update gets stuck at 50 percent.,Technical Support,Medium
+T061,Rahul,I cancelled order ORD-4002 ten days ago and still have not got my money back.,Refund,High
+T062,Fathima,When will the refund for ORD-4015 reach my bank account?,Refund,Medium
+T063,Arjun,"I want my money back, the product never arrived.",Refund,High
+T064,Meera,Refund was approved but only half the amount was credited.,Refund,High
+T065,Vishnu,How long do refunds usually take?,Refund,Low
+T066,Sneha,Please refund the shipping fee since delivery was late.,Refund,Medium
+T067,Nikhil,"I returned the item last week, when do I get my refund?",Refund,Medium
+T068,Aisha,The refund went to store credit but I want it on my card.,Refund,Medium
+T069,Kiran,I was promised a refund on call but nothing happened. This is the third time I am asking.,Refund,High
+T070,Anjali,Can I get a refund for a digital gift card?,Refund,Low
+T071,Rahul,Refund status shows processed but my account has no credit.,Refund,Medium
+T072,Fathima,"I want a full refund for the damaged blender, I do not want a replacement.",Refund,Medium
+T073,Arjun,Is a partial refund possible if I keep the item?,Refund,Low
+T074,Meera,My cancelled subscription should have been refunded for the unused months.,Refund,Medium
+T075,Vishnu,"Money back for ORD-4107 please, I ordered by mistake and cancelled right away.",Refund,Medium
+T076,Sneha,The refund was sent to an old card that is closed. I need this fixed urgently.,Refund,High
+T077,Nikhil,Do you refund the price difference if the item goes on sale?,Refund,Low
+T078,Aisha,Still waiting to be reimbursed for the order you cancelled from your side.,Refund,Medium
+T079,Kiran,You cancelled my order but kept my payment. Give my money back immediately.,Refund,High
+T080,Anjali,Just checking if my refund request was received.,Refund,Low
+T081,Rahul,I received the wrong size shoes and want to send them back.,Return,Medium
+T082,Fathima,How do I return an item from ORD-5003?,Return,Low
+T083,Arjun,"The jacket is damaged, please arrange a pickup.",Return,Medium
+T084,Meera,The return pickup was scheduled twice but nobody came.,Return,High
+T085,Vishnu,Can I exchange this shirt for a larger size?,Return,Low
+T086,Sneha,What is your return policy for electronics?,Return,Low
+T087,Nikhil,I got a completely different product than what I ordered. Take it back immediately.,Return,High
+T088,Aisha,The return label you emailed does not print.,Return,Medium
+T089,Kiran,"I want to return the mixer, it does not match the description.",Return,Medium
+T090,Anjali,Is the return window still open for ORD-5066?,Return,Low
+T091,Rahul,The courier refused to accept my return package.,Return,Medium
+T092,Fathima,Please send a replacement for the broken phone case.,Return,Medium
+T093,Arjun,"I dropped the parcel at the collection point, but the return is not showing in my account.",Return,Medium
+T094,Meera,Can I return an item without the original box?,Return,Low
+T095,Vishnu,"I need to send back a gift I received, I do not have the order number.",Return,Low
+T096,Sneha,The product arrived used and dirty. I want it picked up urgently.,Return,High
+T097,Nikhil,Return request for ORD-5121 was rejected without any reason.,Return,High
+T098,Aisha,Do I have to pay for return shipping?,Return,Low
+T099,Kiran,I want to exchange the watch for a different colour.,Return,Low
+T100,Anjali,The pickup person took the wrong item for return.,Return,High
